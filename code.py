@@ -9,9 +9,12 @@ data = {
 
 df = pd.DataFrame(data)
 
-# New entry
-new_entry = pd.DataFrame([{'name': 'Frank', 'age': 50, 'city': 'San Francisco'}])
-df = pd.concat([df, new_entry], ignore_index=True)
+# New entries
+new_entries = pd.DataFrame([
+    {'name': 'Frank', 'age': 50, 'city': 'San Francisco'},
+    {'name': 'Grace', 'age': 28, 'city': 'Seattle'}
+])
+df = pd.concat([df, new_entries], ignore_index=True)
 
 data_dir = 'data'
 os.makedirs(data_dir, exist_ok=True)
