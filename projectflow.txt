@@ -6,3 +6,13 @@
 6. now we will write "dvc init"
 7. now create a new directory with a command S3 by command mkdir S3
 8. now we do "dvc remote add -d myremote S3"
+9. dvc add data/
+10. git rm -r --cached 'data'
+11. git commit -m "stop tracking data"  
+12. dvc add data/
+13. Now it will ask to do : (“git rm -r –cached ‘data’ “ and “git commit -m “stop tracking data””)
+Because initially we were tracking data/ folder from git so now we remove it for DVC to handle.
+14. Again we do “dvc add data/”(create data.dvc) then “git add .gitignore data.dvc”
+15. Now – “dvc commit” and then “dvc push”
+16. Now make changes to code.py to append a new row in data and check the changes during DVC.
+17. Again   "dvc commit" and then "dvc push"
