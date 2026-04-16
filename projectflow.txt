@@ -1,0 +1,8 @@
+1. Create Git Repo and clone in it local
+2. Create a file code.py and addto ti.(it will save  a csv file to a new "data" folder)
+3. Do a git add commit push
+4. Now you will intitiate DVC
+5. pip install DVC
+6. now we will write "dvc init"
+7. now create a new directory with a command S3 by command mkdir S3
+8. now we do "dvc remote add -d myremote S3"
